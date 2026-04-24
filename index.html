@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grande Lancamento</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-shape bg-shape-1" aria-hidden="true"></div>
+  <div class="bg-shape bg-shape-2" aria-hidden="true"></div>
+
+  <main class="container" id="conteudoPagina" hidden>
+    <header class="hero">
+      <p class="kicker">Evento Especial</p>
+      <h1 id="mensagemLancamento">Bem-vindo(a)!</h1>
+      <p id="boasVindas" class="subtitle"></p>
+    </header>
+
+    <section class="card">
+      <h2>Escreva uma mensagem</h2>
+      <div class="form-row">
+        <input
+          type="text"
+          id="campoTexto"
+          placeholder="Digite algo aqui..."
+          aria-label="Campo de texto"
+        />
+        <button id="botaoMostrar" type="button">Mostrar texto</button>
+      </div>
+      <p id="resultadoTexto" class="resultado">Seu texto vai aparecer aqui.</p>
+    </section>
+
+    <section class="card controls">
+      <h2>Tema da pagina</h2>
+      <button id="alternarTema" type="button">Alternar claro/escuro</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
